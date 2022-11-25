@@ -19,7 +19,7 @@ As you can all conclude based on the text above, the project will have 8 main pa
 
 > Note that this specification is subject to change, and will certainly be modified in the future!
 
-<img src="UseCaseDiagram1.svg" alt="drawing"/>
+<img src="https://github.com/LWSSC/lws/blob/main/docs/UseCaseDiagram1.svg" alt="drawing"/>
 
 
 # <img src="https://github.com/LWSSC/lws/blob/main/docs/zevs.png" alt="drawing" height="55"/> Jupiter - Cloud storage API 
