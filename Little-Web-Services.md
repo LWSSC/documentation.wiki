@@ -1,6 +1,3 @@
-
-<center>Little Web Services</center>
-
 <br><br><br><br>
 
 ![lws](lws.png)
