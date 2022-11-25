@@ -1,6 +1,6 @@
 ![lws](https://github.com/LWSSC/lws/blob/main/docs/lws.png)
 
-Little Web Service is a non-profitable project to test our skills in networking and golang development.
+Little Web Service is a non-profitable project to test our skills in networking and Go development.
 <br>
 The goal of this project is to create simple IaaT(Infrastructure as a Service) and SaaS(Software as a Service) using Go programming language.  
 
